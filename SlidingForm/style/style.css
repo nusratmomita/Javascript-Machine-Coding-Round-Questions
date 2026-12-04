@@ -43,6 +43,7 @@ body{
     justify-content: center;
     align-items: center;
     gap: 30px;
+    border: 2px solid red;
 }
 
 #login_form>input,#signup_form>input{
