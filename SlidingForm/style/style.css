@@ -10,10 +10,13 @@ body{
 }
 
 .form_div{
+    position: relative;
     background-color: #fff;
     box-shadow: 8px 8px 20px rgb(128, 128, 128);
     height: 600px;
     width: 500px;
+    overflow: hidden;
+    position: relative;
 }
 
 .form_btns{
@@ -38,12 +41,25 @@ body{
 
 #login_form,#signup_form{
     margin-top: 100px;
+    position: absolute;
+    top: 100px;
+    left: 0;
+    width: 100%;
+
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     gap: 30px;
-    border: 2px solid red;
+    
+    opacity: 1;
+    visibility: visible;
+    transform: translateX(0);
+    transition: all 0.5s ease-in-out;
+}
+
+#signup_form{
+    margin-top: 30px;
 }
 
 #login_form>input,#signup_form>input{
@@ -68,10 +84,23 @@ body{
     cursor: pointer;
 }
 
-.active_btn{
+.slider {
     height: 60px;
-    width: 190px;
+    width: 150px;
     border-radius: 50px;
     background-image: linear-gradient(to right,rgb(255, 195, 110),rgb(255, 146, 91));
+    position: absolute;
+    top: 20px;
+    left: 100px;
     transition: all 0.5s ease-in-out;
+}
+
+.moveSlider {
+    left: 250px;
+}
+
+.hidden {
+    opacity: 0 !important;
+    visibility: hidden !important;
+    transform: translateX(100%) !important;
 }
