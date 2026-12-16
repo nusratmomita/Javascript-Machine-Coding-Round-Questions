@@ -1,0 +1,71 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAPTCHA Matching</title>
+    <link rel="stylesheet" href="./style/style.css">
+</head>
+<body>
+
+    <main class="main_div">
+
+        <h2>CAPTCHA Verification</h2>
+
+        <form class="captcha_form">
+
+            <label for="captcha" class="label_text">
+                Enter CAPTCHA:
+            </label>
+
+            <input
+                class="captcha_text_field"
+                type="text"
+                name="captcha"
+                id="captcha"
+                placeholder="Enter CAPTCHA code"
+                autocomplete="off"
+                autocapitalize="off"
+                spellcheck="false"
+                required
+            >
+
+            <div class="captcha_div">
+
+                <span class="captcha_text">
+                    CAPTCHA Code
+                </span>
+
+                <div id="captcha_code"></div>
+
+                <button
+                    type="button"
+                    class="reload_btn"
+                    aria-label="Generate a new CAPTCHA"
+                    title="Refresh CAPTCHA"
+                >
+                    ↻
+                </button>
+
+            </div>
+
+            <button type="submit" class="submit_btn">
+                Verify CAPTCHA
+            </button>
+
+        </form>
+
+        <div
+            class="message_to_show"
+            role="status"
+            aria-live="polite"
+        >
+            Enter the CAPTCHA code above.
+        </div>
+
+    </main>
+
+    <script src="./src/index.js"></script>
+</body>
+</html>
