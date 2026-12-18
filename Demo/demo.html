@@ -1,35 +1,23 @@
 <!DOCTYPE html>
-<html lang="en">
-  
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="demo.css">
-    <link rel="stylesheet" href="https://use.fontawesome.com/releases/v5.15.3/css/all.css" integrity="sha384-SZXxX4whJ79/gErwcOYf+zWLeJdY/qpuqC4cAa9rOGUstPomtqpuNWT9wdPEn2fk" crossorigin="anonymous">
-    <script src="demo.js"></script>
+    <link rel="stylesheet" href=
+"https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" />
+    <script src=
+        "https://code.jquery.com/jquery-3.6.0.min.js ">
+    </script>
+    <link rel="stylesheet" href="./demo.css" />
 </head>
 
-<body onload="generate()">
-    <div id="user-input" class="inline">
-        <input type="text" 
-               id="submit" 
-               placeholder="Captcha code" />
-    </div>
+<body>
+    <div id="arrow-left" class="arrow"></div>
+    <div class="slide slide1"></div>
+    <div class="slide slide2"></div>
+    <div class="slide slide3"></div>
+    <div id="arrow-right" class="arrow"></div>
 
-    <div class="inline" onclick="generate()">
-        <i class="fas fa-sync"></i>
-    </div>
 
-    <div id="image" 
-         class="inline" 
-         selectable="False">
-    </div>
-    <input type="submit" 
-           id="btn" 
-           onclick="printmsg()" />
-
-    <p id="key"></p>
+    <script src="demo.js"></script>
 </body>
-  
+
 </html>
