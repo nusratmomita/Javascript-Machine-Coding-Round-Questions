@@ -16,7 +16,7 @@ function startSlide(){
     sliderImages[currentImage].style.display = 'block';
 }
 
-// + sliderImages.length -> to avoid negative bound
+// (+ sliderImages.length) -> to avoid negative bound
 function slideLeft(){
     currentImage = (currentImage - 1 + sliderImages.length) % sliderImages.length;
     startSlide();
